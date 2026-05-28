@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bm5thlpoqfgr3"]
+
+[ext_resource type="PackedScene" uid="uid://c1maa6ha0hxdo" path="res://scenes/chao.tscn" id="1_l87e5"]
+[ext_resource type="PackedScene" uid="uid://c05pe4nuxd0e4" path="res://scenes/player.tscn" id="2_ctv5h"]
+
+[sub_resource type="Environment" id="Environment_l87e5"]
+background_color = Color(0.5853786, 0.8425429, 1, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.67665267, 0.69357246, 0.714871, 1)
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_ctv5h"]
+
+[sub_resource type="Compositor" id="Compositor_3p5yu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l87e5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l87e5"]
+albedo_color = Color(1, 0, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l87e5"]
+material = SubResource("StandardMaterial3D_l87e5")
+
+[node name="Node3D" type="Node3D" unique_id=1815937219]
+
+[node name="StaticBody3D" parent="." unique_id=668235517 instance=ExtResource("1_l87e5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, -0.05449903)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2032915181]
+environment = SubResource("Environment_l87e5")
+camera_attributes = SubResource("CameraAttributesPractical_ctv5h")
+compositor = SubResource("Compositor_3p5yu")
+
+[node name="CharacterBody3D" parent="." unique_id=1932979743 instance=ExtResource("2_ctv5h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8444748, -1.140732, -0.9440336)
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=920894205]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3883588, -3.8399756)
+collision_layer = 3
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=1622088247]
+shape = SubResource("BoxShape3D_l87e5")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=1986475938]
+mesh = SubResource("BoxMesh_l87e5")

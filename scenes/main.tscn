@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d1t5e8gh5eq70"]
+
+[ext_resource type="Script" uid="uid://dqf6fcy7dtnii" path="res://scenes/main.gd" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://bm5thlpoqfgr3" path="res://scenes/teste_level.tscn" id="2_0wfyh"]
+
+[node name="Main" type="Node" unique_id=547972563]
+script = ExtResource("1_o5qli")
+
+[node name="World" type="Node3D" parent="." unique_id=1990758380]
+
+[node name="Node3D" parent="World" unique_id=1815937219 instance=ExtResource("2_0wfyh")]
+
+[node name="Interface" type="Control" parent="." unique_id=820141707]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=595942261]
+transform = Transform3D(0.34310237, 0, 0.93929803, 0, 1, 0, -0.93929803, 0, 0.34310237, 4.500493, 1.4130304, -1.4201777)
+fov = 90.0
