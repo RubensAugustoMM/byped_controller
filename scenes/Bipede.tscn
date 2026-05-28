@@ -1,0 +1,494 @@
+[gd_scene format=4 uid="uid://mvgpb5bk13dy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cdbul"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_kc5tp"]
+resource_name = "Bipede_Cube_022"
+_surfaces = [{
+"aabb": AABB(-0.28586793, 1.2856894, -0.18479952, 0.57173586, 0.3022895, 0.40698156),
+"attribute_data": PackedByteArray("AADAPgAAgD8AACA/AABAPwAAID8AAIA/AADAPgAAQD8AAMA+AABAPwAAID8AAAA/AAAgPwAAQD8AAMA+AAAAPwAAwD4AAAA/AAAgPwAAgD4AACA/AAAAPwAAwD4AAIA+AADAPgAAgD4AACA/AAAAAAAAID8AAIA+AADAPgAAAAAAAAA+AAAAPwAAwD4AAIA+AADAPgAAAD8AAAA+AACAPgAAID8AAAA/AABgPwAAgD4AAGA/AAAAPwAAID8AAIA+"),
+"bone_aabbs": [AABB(-0.28586793, 1.2856894, -0.18479952, 0.57173586, 0.3022895, 0.40699154)],
+"format": 34359745559,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_cdbul"),
+"primitive": 3,
+"skin_data": PackedByteArray("AAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAP//AAAAAAAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("SF2SvniRpD+wg2M+SF2SvuRCyz8WPD2+SF2SvuRCyz+wg2M+SF2SvniRpD8WPD2+SF2SvniRpD8WPD2+SF2SPuRCyz8WPD2+SF2SvuRCyz8WPD2+SF2SPniRpD8WPD2+SF2SPniRpD8WPD2+SF2SPuRCyz+wg2M+SF2SPuRCyz8WPD2+SF2SPniRpD+wg2M+SF2SPniRpD+wg2M+SF2SvuRCyz+wg2M+SF2SPuRCyz+wg2M+SF2SvniRpD+wg2M+SF2SvniRpD8WPD2+SF2SPniRpD+wg2M+SF2SPniRpD8WPD2+SF2SvniRpD+wg2M+SF2SPuRCyz8WPD2+SF2SvuRCyz+wg2M+SF2SvuRCyz8WPD2+SF2SPuRCyz+wg2M+AAD/f/9///8AAP9//3///wAA/3//f///AAD/f/9//////////3//////////f/////////9//////////3///////3//f///////f/9///////9//3///////3//f////3//f/9/////f/9//3////9//3//f////3//f/9/////fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="Skin" id="Skin_pbqae"]
+resource_name = "Skin"
+bind_count = 7
+bind/0/name = &"Hips"
+bind/0/bone = -1
+bind/0/pose = Transform3D(1, 2.7500782e-08, -2.3682713e-07, -2.4869e-14, 0.9933254, 0.11534657, 2.3841852e-07, -0.115346685, 0.9933254, -3.5286515e-08, -1.3069541, 0.14800243)
+bind/1/name = &"Tigh.L"
+bind/1/bone = -1
+bind/1/pose = Transform3D(1, -1.0669683e-08, -9.979506e-09, -9.979458e-09, -0.99776834, 0.06677207, -1.0670008e-08, -0.06677191, -0.9977688, -0.16448298, 1.3558394, 0.090734474)
+bind/2/name = &"Calf.L"
+bind/2/bone = -1
+bind/2/pose = Transform3D(1, -1.3298756e-08, 2.3804768e-07, 1.8651759e-14, -0.9984431, -0.05577888, 2.3841838e-07, 0.055778977, -0.9984437, -0.16448301, 0.80110663, -0.00731382)
+bind/3/name = &"Foot.L"
+bind/3/bone = -1
+bind/3/pose = Transform3D(1, 4.5150878e-07, 1.5334264e-07, 2.9842814e-13, -0.3215824, 0.9468822, 4.768376e-07, -0.94688165, -0.3215825, -0.16448307, 0.042166073, 0.12415558)
+bind/4/name = &"Tigh.R"
+bind/4/bone = -1
+bind/4/pose = Transform3D(1, -9.2448165e-09, 1.1312125e-08, -9.979473e-09, -0.99776834, 0.06677204, 1.0669407e-08, -0.06677191, -0.9977686, 0.164483, 1.3558394, 0.09073447)
+bind/5/name = &"Calf.R"
+bind/5/bone = -1
+bind/5/pose = Transform3D(1, 1.3298756e-08, -2.3804765e-07, 2.042811e-14, -0.9984431, -0.05577888, -2.3841892e-07, 0.055778977, -0.9984435, 0.16448298, 0.80110663, -0.007313826)
+bind/6/name = &"Foot.R"
+bind/6/bone = -1
+bind/6/pose = Transform3D(1, -4.515088e-07, -1.5334263e-07, 1.5631948e-13, -0.32158265, 0.946882, -4.768377e-07, -0.9468817, -0.32158253, 0.16448306, 0.04216611, 0.12415558)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ig8f"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8bl4u"]
+resource_name = "Bipede_Cube_024"
+_surfaces = [{
+"aabb": AABB(0.041776754, 0.074288815, -0.10292563, 0.2454125, 0.72138834, 0.2507103),
+"attribute_data": PackedByteArray("AADAPgAAgD8AACA/AABAPwAAID8AAIA/AADAPgAAQD8AAMA+AABAPwAAID8AAAA/AAAgPwAAQD8AAMA+AAAAPwAAwD4AAAA/AAAgPwAAgD4AACA/AAAAPwAAwD4AAIA+AADAPgAAgD4AACA/AAAAAAAAID8AAIA+AADAPgAAAAAAAAA+AAAAPwAAwD4AAIA+AADAPgAAAD8AAAA+AACAPgAAID8AAAA/AABgPwAAgD4AAGA/AAAAPwAAID8AAIA+"),
+"bone_aabbs": [AABB(0, 0, 0, -1, -1, -1), AABB(0.041776754, 0.7956772, 0.14778468, 0.2454125, 1.001358e-05, 9.998679e-06), AABB(0.041776754, 0.074288815, -0.10292563, 0.2454125, 0.72138834, 0.25072032)],
+"format": 34359745559,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_8ig8f"),
+"primitive": 3,
+"skin_data": PackedByteArray("AgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAEAAAAAAJD/bgAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgABAAAAAADk/xoAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAQAAAAAAkP9uAAAAAAACAAEAAAAAAOT/GgAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgAAAAAAAAD//wAAAAAAAAIAAAAAAAAA//8AAAAAAAACAAAAAAAAAP//AAAAAAAAAgABAAAAAACQ/24AAAAAAAIAAAAAAAAA//8AAAAAAAACAAEAAAAAAOT/GgAAAAAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("Gh4rPbwkmD3eVBc+Gh4rPYCxSz+sytK9Gh4rPYCxSz/eVBc+Gh4rPbwkmD2sytK9Gh4rPbwkmD2sytK9eAqTPoCxSz+sytK9Gh4rPYCxSz+sytK9eAqTPrwkmD2sytK9eAqTPrwkmD2sytK9eAqTPoCxSz/eVBc+eAqTPoCxSz+sytK9eAqTPrwkmD3eVBc+eAqTPrwkmD3eVBc+Gh4rPYCxSz/eVBc+eAqTPoCxSz/eVBc+Gh4rPbwkmD3eVBc+Gh4rPbwkmD2sytK9eAqTPrwkmD3eVBc+eAqTPrwkmD2sytK9Gh4rPbwkmD3eVBc+eAqTPoCxSz+sytK9Gh4rPYCxSz/eVBc+Gh4rPYCxSz+sytK9eAqTPoCxSz/eVBc+AAD/f/9///8AAP9//3///wAA/3//f///AAD/f/9//////////3//////////f/////////9//////////3///////3//f///////f/9///////9//3///////3//f////3//f/9/////f/9//3////9//3//f////3//f/9/////fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a5lcy"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_g760h"]
+resource_name = "Bipede_Cube_028"
+_surfaces = [{
+"aabb": AABB(0.041776754, 0.021348394, -0.088774025, 0.2454125, 0.11849686, 0.3480123),
+"attribute_data": PackedByteArray("AADAPgAAgD8AACA/AABAPwAAID8AAIA/AADAPgAAQD8AAMA+AABAPwAAID8AAAA/AAAgPwAAQD8AAMA+AAAAPwAAwD4AAAA/AAAgPwAAgD4AACA/AAAAPwAAwD4AAIA+AADAPgAAgD4AACA/AAAAAAAAID8AAIA+AADAPgAAAAAAAAA+AAAAPwAAwD4AAIA+AADAPgAAAD8AAAA+AACAPgAAID8AAAA/AABgPwAAgD4AAGA/AAAAPwAAID8AAIA+"),
+"bone_aabbs": [AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0.041776754, 0.021348394, -0.088774025, 0.2454125, 0.118506856, 9.998679e-06), AABB(0.041776754, 0.021348394, -0.088774025, 0.2454125, 0.11849686, 0.3480223)],
+"format": 34359745559,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_a5lcy"),
+"primitive": 3,
+"skin_data": PackedByteArray("AwAAAAAAAAD//wAAAAAAAAMAAgAAAAAA4/8bAAAAAAADAAAAAAAAAP//AAAAAAAAAwACAAAAAACl/FkDAAAAAAMAAgAAAAAApfxZAwAAAAADAAIAAAAAAHH+jQEAAAAAAwACAAAAAADj/xsAAAAAAAMAAAAAAAAA//8AAAAAAAADAAAAAAAAAP//AAAAAAAAAwAAAAAAAAD//wAAAAAAAAMAAgAAAAAAcf6NAQAAAAADAAAAAAAAAP//AAAAAAAAAwAAAAAAAAD//wAAAAAAAAMAAAAAAAAA//8AAAAAAAADAAAAAAAAAP//AAAAAAAAAwAAAAAAAAD//wAAAAAAAAMAAgAAAAAApfxZAwAAAAADAAAAAAAAAP//AAAAAAAAAwAAAAAAAAD//wAAAAAAAAMAAAAAAAAA//8AAAAAAAADAAIAAAAAAHH+jQEAAAAAAwAAAAAAAAD//wAAAAAAAAMAAgAAAAAA4/8bAAAAAAADAAAAAAAAAP//AAAAAAAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("Gh4rPdTirjzhuoQ+Gh4rPZgzDz4oz7W9Gh4rPZgzDz7huoQ+Gh4rPdTirjwoz7W9Gh4rPdTirjwoz7W9eAqTPpgzDz4oz7W9Gh4rPZgzDz4oz7W9eAqTPtTirjwoz7W9eAqTPtTirjwoz7W9eAqTPpgzDz7huoQ+eAqTPpgzDz4oz7W9eAqTPtTirjzhuoQ+eAqTPtTirjzhuoQ+Gh4rPZgzDz7huoQ+eAqTPpgzDz7huoQ+Gh4rPdTirjzhuoQ+Gh4rPdTirjwoz7W9eAqTPtTirjzhuoQ+eAqTPtTirjwoz7W9Gh4rPdTirjzhuoQ+eAqTPpgzDz4oz7W9Gh4rPZgzDz7huoQ+Gh4rPZgzDz4oz7W9eAqTPpgzDz7huoQ+AAD/f/9///8AAP9//3///wAA/3//f///AAD/f/9//////////3//////////f/////////9//////////3///////3//f///////f/9///////9//3///////3//f////3//f/9/////f/9//3////9//3//f////3//f/9/////fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6l4bm"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_5524q"]
+resource_name = "Bipede_Cube_023"
+_surfaces = [{
+"aabb": AABB(0.041776754, 0.79551584, -0.10292563, 0.2454125, 0.6695635, 0.2507103),
+"attribute_data": PackedByteArray("AADAPgAAgD8AACA/AABAPwAAID8AAIA/AADAPgAAQD8AAMA+AABAPwAAID8AAAA/AAAgPwAAQD8AAMA+AAAAPwAAwD4AAAA/AAAgPwAAgD4AACA/AAAAPwAAwD4AAIA+AADAPgAAgD4AACA/AAAAAAAAID8AAIA+AADAPgAAAAAAAAA+AAAAPwAAwD4AAIA+AADAPgAAAD8AAAA+AACAPgAAID8AAAA/AABgPwAAgD4AAGA/AAAAPwAAID8AAIA+"),
+"bone_aabbs": [AABB(0, 0, 0, -1, -1, -1), AABB(0.041776754, 0.79551584, -0.10292563, 0.2454125, 0.6695635, 0.25072032), AABB(0.041776754, 0.79551584, -0.10292563, 0.2454125, 1.001358e-05, 0.25072032)],
+"format": 34359745559,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_6l4bm"),
+"primitive": 3,
+"skin_data": PackedByteArray("AQACAAAAAADf/x8AAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAgAAAAAA4/8bAAAAAAABAAIAAAAAAOP/GwAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAIAAAAAAPH/DQAAAAAAAQACAAAAAADx/w0AAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAAAQACAAAAAADf/x8AAAAAAAEAAAAAAAAA//8AAAAAAAABAAIAAAAAAPH/DQAAAAAAAQACAAAAAADj/xsAAAAAAAEAAgAAAAAA3/8fAAAAAAABAAAAAAAAAP//AAAAAAAAAQAAAAAAAAD//wAAAAAAAAEAAAAAAAAA//8AAAAAAAABAAAAAAAAAP//AAAAAAAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("Gh4rPe2mSz/eVBc+Gh4rPbiHuz+sytK9Gh4rPbiHuz/eVBc+Gh4rPe2mSz+sytK9Gh4rPe2mSz+sytK9eAqTPriHuz+sytK9Gh4rPbiHuz+sytK9eAqTPu2mSz+sytK9eAqTPu2mSz+sytK9eAqTPriHuz/eVBc+eAqTPriHuz+sytK9eAqTPu2mSz/eVBc+eAqTPu2mSz/eVBc+Gh4rPbiHuz/eVBc+eAqTPriHuz/eVBc+Gh4rPe2mSz/eVBc+Gh4rPe2mSz+sytK9eAqTPu2mSz/eVBc+eAqTPu2mSz+sytK9Gh4rPe2mSz/eVBc+eAqTPriHuz+sytK9Gh4rPbiHuz/eVBc+Gh4rPbiHuz+sytK9eAqTPriHuz/eVBc+AAD/f/9///8AAP9//3///wAA/3//f///AAD/f/9//////////3//////////f/////////9//////////3///////3//f///////f/9///////9//3///////3//f////3//f/9/////f/9//3////9//3//f////3//f/9/////fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kwuc1"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_06ova"]
+resource_name = "Bipede_Cube_030"
+_surfaces = [{
+"aabb": AABB(-0.28718925, 0.07428864, -0.10292561, 0.2454125, 0.72138834, 0.25071028),
+"attribute_data": PackedByteArray("AAAAPgAAAD8AAMA+AACAPgAAAD4AAIA+AADAPgAAAD8AAMA+AACAPwAAID8AAEA/AADAPgAAQD8AACA/AACAPwAAwD4AAIA+AAAgPwAAAAAAAMA+AAAAAAAAID8AAIA+AADAPgAAAD8AACA/AACAPgAAwD4AAIA+AAAgPwAAAD8AACA/AAAAPwAAYD8AAIA+AAAgPwAAgD4AAGA/AAAAPwAAwD4AAEA/AAAgPwAAAD8AAMA+AAAAPwAAID8AAEA/"),
+"bone_aabbs": [AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(-0.28718925, 0.79567695, 0.14778467, 1.001358e-05, 1.001358e-05, 9.998679e-06), AABB(-0.28718925, 0.07428864, -0.10292561, 0.2454225, 0.72138834, 0.25071028)],
+"format": 34359745559,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_kwuc1"),
+"primitive": 3,
+"skin_data": PackedByteArray("BQAAAAAAAAD//wAAAAAAAAUAAAAAAAAA//8AAAAAAAAFAAAAAAAAAP//AAAAAAAABQAAAAAAAAD//wAAAAAAAAUAAAAAAAAA//8AAAAAAAAFAAAAAAAAAP//AAAAAAAABQAAAAAAAAD//wAAAAAAAAUAAAAAAAAA//8AAAAAAAAFAAAAAAAAAP//AAAAAAAABQAAAAAAAAD//wAAAAAAAAUAAAAAAAAA//8AAAAAAAAFAAQAAAAAAIH/fQAAAAAABQAAAAAAAAD//wAAAAAAAAUABAAAAAAAgf99AAAAAAAFAAAAAAAAAP//AAAAAAAABQAAAAAAAAD//wAAAAAAAAUAAAAAAAAA//8AAAAAAAAFAAAAAAAAAP//AAAAAAAABQAEAAAAAACB/30AAAAAAAUAAAAAAAAA//8AAAAAAAAFAAAAAAAAAP//AAAAAAAABQAAAAAAAAD//wAAAAAAAAUAAAAAAAAA//8AAAAAAAAFAAAAAAAAAP//AAAAAAAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("GB4rvaQkmD2qytK9eAqTvqQkmD3dVBc+GB4rvaQkmD3dVBc+eAqTvqQkmD2qytK9GB4rvaQkmD3dVBc+GB4rvXyxSz+qytK9GB4rvaQkmD2qytK9GB4rvXyxSz/dVBc+eAqTvqQkmD3dVBc+GB4rvXyxSz/dVBc+GB4rvaQkmD3dVBc+eAqTvnyxSz/dVBc+eAqTvqQkmD2qytK9eAqTvnyxSz/dVBc+eAqTvqQkmD3dVBc+eAqTvnyxSz+qytK9eAqTvnyxSz+qytK9GB4rvXyxSz/dVBc+eAqTvnyxSz/dVBc+GB4rvXyxSz+qytK9GB4rvaQkmD2qytK9eAqTvnyxSz+qytK9eAqTvqQkmD2qytK9GB4rvXyxSz+qytK9/38AAAAA/z//fwAAAAD/P/9/AAAAAP8//38AAAAA/z////9//38AAP///3//fwAA////f/9/AAD///9//38AAP9//3//fwAA/3//f/9/AAD/f/9//38AAP9//3//fwAAAAD/f/9/AAAAAP9//38AAAAA/3//fwAAAAD/f/9/AAD/f///////P/9///////8//3///////z//f///////P///////fwAA//////9/AAD//////38AAP//////fwAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lr2xm"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_nljfd"]
+resource_name = "Bipede_Cube_029"
+_surfaces = [{
+"aabb": AABB(-0.28718925, 0.021348622, -0.088774025, 0.2454125, 0.11849685, 0.34801227),
+"attribute_data": PackedByteArray("AAAAPgAAAD8AAMA+AACAPgAAAD4AAIA+AADAPgAAAD8AAMA+AACAPwAAID8AAEA/AADAPgAAQD8AACA/AACAPwAAwD4AAIA+AAAgPwAAAAAAAMA+AAAAAAAAID8AAIA+AADAPgAAAD8AACA/AACAPgAAwD4AAIA+AAAgPwAAAD8AACA/AAAAPwAAYD8AAIA+AAAgPwAAgD4AAGA/AAAAPwAAwD4AAEA/AAAgPwAAAD8AAMA+AAAAPwAAID8AAEA/"),
+"bone_aabbs": [AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(-0.28718925, 0.021348622, -0.088774025, 0.2454225, 0.11849685, 9.998679e-06), AABB(-0.28718925, 0.021348622, -0.088774025, 0.2454225, 0.11849685, 0.34801227)],
+"format": 34359745559,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_lr2xm"),
+"primitive": 3,
+"skin_data": PackedByteArray("BgAFAAAAAAD/+/8DAAAAAAYAAAAAAAAA//8AAAAAAAAGAAAAAAAAAP//AAAAAAAABgAFAAAAAABg/54AAAAAAAYAAAAAAAAA//8AAAAAAAAGAAUAAAAAAK3/UQAAAAAABgAFAAAAAAD/+/8DAAAAAAYAAAAAAAAA//8AAAAAAAAGAAAAAAAAAP//AAAAAAAABgAAAAAAAAD//wAAAAAAAAYAAAAAAAAA//8AAAAAAAAGAAAAAAAAAP//AAAAAAAABgAFAAAAAABg/54AAAAAAAYAAAAAAAAA//8AAAAAAAAGAAAAAAAAAP//AAAAAAAABgAFAAAAAAB6/oQBAAAAAAYABQAAAAAAev6EAQAAAAAGAAAAAAAAAP//AAAAAAAABgAAAAAAAAD//wAAAAAAAAYABQAAAAAArf9RAAAAAAAGAAUAAAAAAP/7/wMAAAAABgAFAAAAAAB6/oQBAAAAAAYABQAAAAAAYP+eAAAAAAAGAAUAAAAAAK3/UQAAAAAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("GB4rvU7jrjwoz7W9eAqTvk7jrjzguoQ+GB4rvU7jrjzguoQ+eAqTvk7jrjwoz7W9GB4rvU7jrjzguoQ+GB4rvaczDz4oz7W9GB4rvU7jrjwoz7W9GB4rvaczDz7guoQ+eAqTvk7jrjzguoQ+GB4rvaczDz7guoQ+GB4rvU7jrjzguoQ+eAqTvqczDz7guoQ+eAqTvk7jrjwoz7W9eAqTvqczDz7guoQ+eAqTvk7jrjzguoQ+eAqTvqczDz4oz7W9eAqTvqczDz4oz7W9GB4rvaczDz7guoQ+eAqTvqczDz7guoQ+GB4rvaczDz4oz7W9GB4rvU7jrjwoz7W9eAqTvqczDz4oz7W9eAqTvk7jrjwoz7W9GB4rvaczDz4oz7W9/38AAAAA/z//fwAAAAD/P/9/AAAAAP8//38AAAAA/z////9//38AAP///3//fwAA////f/9/AAD///9//38AAP9//3//fwAA/3//f/9/AAD/f/9//38AAP9//3//fwAAAAD/f/9/AAAAAP9//38AAAAA/3//fwAAAAD/f/9/AAD/f///////P/9///////8//3///////z//f///////P///////fwAA//////9/AAD//////38AAP//////fwAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qdut7"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_da7el"]
+resource_name = "Bipede_Cube_031"
+_surfaces = [{
+"aabb": AABB(-0.28718925, 0.7955158, -0.10292563, 0.2454125, 0.6695634, 0.2507103),
+"attribute_data": PackedByteArray("AAAAPgAAAD8AAMA+AACAPgAAAD4AAIA+AADAPgAAAD8AAMA+AACAPwAAID8AAEA/AADAPgAAQD8AACA/AACAPwAAwD4AAIA+AAAgPwAAAAAAAMA+AAAAAAAAID8AAIA+AADAPgAAAD8AACA/AACAPgAAwD4AAIA+AAAgPwAAAD8AACA/AAAAPwAAYD8AAIA+AAAgPwAAgD4AAGA/AAAAPwAAwD4AAEA/AAAgPwAAAD8AAMA+AAAAPwAAID8AAEA/"),
+"bone_aabbs": [AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(-0.28718925, 0.7955158, -0.10292563, 0.2454225, 0.6695634, 0.2507103), AABB(-0.28718925, 0.7955158, -0.10292563, 0.2454225, 1.001358e-05, 0.2507103)],
+"format": 34359745559,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_qdut7"),
+"primitive": 3,
+"skin_data": PackedByteArray("BAAFAAAAAAB1/4kAAAAAAAQAAAAAAAAA//8AAAAAAAAEAAUAAAAAAO7/EAAAAAAABAAFAAAAAABJ/bUCAAAAAAQABQAAAAAA7v8QAAAAAAAEAAAAAAAAAP//AAAAAAAABAAFAAAAAAB1/4kAAAAAAAQAAAAAAAAA//8AAAAAAAAEAAAAAAAAAP//AAAAAAAABAAAAAAAAAD//wAAAAAAAAQABQAAAAAA7v8QAAAAAAAEAAAAAAAAAP//AAAAAAAABAAFAAAAAABJ/bUCAAAAAAQAAAAAAAAA//8AAAAAAAAEAAAAAAAAAP//AAAAAAAABAAAAAAAAAD//wAAAAAAAAQAAAAAAAAA//8AAAAAAAAEAAAAAAAAAP//AAAAAAAABAAAAAAAAAD//wAAAAAAAAQAAAAAAAAA//8AAAAAAAAEAAUAAAAAAHX/iQAAAAAABAAAAAAAAAD//wAAAAAAAAQABQAAAAAASf21AgAAAAAEAAAAAAAAAP//AAAAAAAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("GB4rveymSz+sytK9eAqTvuymSz/eVBc+GB4rveymSz/eVBc+eAqTvuymSz+sytK9GB4rveymSz/eVBc+GB4rvbeHuz+sytK9GB4rveymSz+sytK9GB4rvbeHuz/eVBc+eAqTvuymSz/eVBc+GB4rvbeHuz/eVBc+GB4rveymSz/eVBc+eAqTvreHuz/eVBc+eAqTvuymSz+sytK9eAqTvreHuz/eVBc+eAqTvuymSz/eVBc+eAqTvreHuz+sytK9eAqTvreHuz+sytK9GB4rvbeHuz/eVBc+eAqTvreHuz/eVBc+GB4rvbeHuz+sytK9GB4rveymSz+sytK9eAqTvreHuz+sytK9eAqTvuymSz+sytK9GB4rvbeHuz+sytK9/38AAAAA/z//fwAAAAD/P/9/AAAAAP8//38AAAAA/z////9//38AAP///3//fwAA////f/9/AAD///9//38AAP9//3//fwAA/3//f/9/AAD/f/9//38AAP9//3//fwAAAAD/f/9/AAAAAP9//38AAAAA/3//fwAAAAD/f/9/AAD/f///////P/9///////8//3///////z//f///////P///////fwAA//////9/AAD//////38AAP//////fwAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8b1hv"]
+radius = 0.017019685
+height = 0.17019685
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_riobe"]
+radius = 0.055985402
+height = 0.55985403
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bpaw8"]
+radius = 0.06701902
+height = 0.6701902
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mjnpv"]
+radius = 0.055985402
+height = 0.55985403
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_rlxs1"]
+radius = 0.06701902
+height = 0.6701902
+
+[node name="Node3D" type="Node3D" unique_id=65896744]
+
+[node name="Bipede" type="Node3D" parent="." unique_id=1514805187]
+
+[node name="Pibede" type="Node3D" parent="Bipede" unique_id=1744866206]
+
+[node name="Skeleton3D" type="Skeleton3D" parent="Bipede/Pibede" unique_id=1342849940]
+bones/0/name = "Hips"
+bones/0/parent = -1
+bones/0/rest = Transform3D(1, -3.5527137e-15, 2.384185e-07, 2.7500777e-08, 0.99332523, -0.115346625, -2.3682715e-07, 0.115346625, 0.99332523, 1.4941049e-17, 1.315302, 0.0037382506)
+bones/0/enabled = true
+bones/0/position = Vector3(1.4941049e-17, 1.315302, 0.0037382506)
+bones/0/rotation = Quaternion(0.0577698, 1.1901017e-07, 6.8866965e-09, 0.99832994)
+bones/0/scale = Vector3(1, 0.9999999, 0.9999999)
+bones/1/name = "Tigh.L"
+bones/1/parent = 0
+bones/1/rest = Transform3D(1, -5.3232316e-08, 2.2379236e-07, -1.174959e-08, -0.9834065, -0.18141541, 2.2973614e-07, 0.18141548, -0.98340607, 0.16448301, 0.04284787, -0.008738913)
+bones/1/enabled = true
+bones/1/position = Vector3(0.16448301, 0.04284787, -0.008738913)
+bones/1/rotation = Quaternion(0.995843, -1.6313292e-08, 1.1385546e-07, 0.091086395)
+bones/1/scale = Vector3(1, 0.99999994, 0.9999995)
+bones/2/name = "Calf.L"
+bones/2/parent = 1
+bones/2/rest = Transform3D(1, 1.1209714e-08, 2.4778748e-07, 1.918444e-08, 0.9924904, -0.12232244, -2.4729792e-07, 0.12232245, 0.99249035, 2.0890665e-08, 0.55985403, 1.9702553e-09)
+bones/2/enabled = true
+bones/2/position = Vector3(2.0890665e-08, 0.55985403, 1.9702553e-09)
+bones/2/rotation = Quaternion(0.06127637, 1.2400437e-07, 1.997435e-09, 0.99812084)
+bones/2/scale = Vector3(1, 1, 0.99999994)
+bones/3/name = "Foot.L"
+bones/3/parent = 2
+bones/3/rest = Transform3D(1, 2.2967943e-07, 4.12878e-07, -4.5935911e-07, 0.26826578, 0.9633448, 1.1049946e-07, -0.96334493, 0.26826575, -1.7437422e-09, 0.6701902, -2.7053373e-09)
+bones/3/enabled = true
+bones/3/position = Vector3(-1.7437422e-09, 0.6701902, -2.7053373e-09)
+bones/3/rotation = Quaternion(-0.6048695, 9.492943e-08, -2.1631836e-07, 0.7963246)
+bones/3/scale = Vector3(1, 1, 0.9999999)
+bones/4/name = "Tigh.R"
+bones/4/parent = 0
+bones/4/rest = Transform3D(1, -5.3232313e-08, 2.4513173e-07, -7.878308e-09, -0.9834065, -0.18141542, 2.5072137e-07, 0.18141545, -0.9834063, -0.16448298, 0.04284787, -0.0087389955)
+bones/4/enabled = true
+bones/4/position = Vector3(-0.16448298, 0.04284787, -0.0087389955)
+bones/4/rotation = Quaternion(0.995843, -1.5341431e-08, 1.2448075e-07, 0.09108638)
+bones/4/scale = Vector3(1, 0.99999994, 0.99999976)
+bones/5/name = "Calf.R"
+bones/5/parent = 4
+bones/5/rest = Transform3D(1, 8.599443e-09, -2.502289e-07, -3.914348e-08, 0.9924904, -0.12232243, 2.4729792e-07, 0.12232244, 0.99249035, 7.925712e-09, 0.55985403, 1.9703545e-09)
+bones/5/enabled = true
+bones/5/position = Vector3(7.925712e-09, 0.55985403, 1.9703545e-09)
+bones/5/rotation = Quaternion(0.061276365, -1.2461588e-07, -1.19582015e-08, 0.99812084)
+bones/5/scale = Vector3(1, 1, 0.99999994)
+bones/6/name = "Foot.R"
+bones/6/parent = 5
+bones/6/rest = Transform3D(1, -2.2967944e-07, -4.1287794e-07, 4.5935911e-07, 0.26826575, 0.96334475, -1.10499485e-07, -0.9633449, 0.26826572, 1.7437439e-09, 0.6701902, -1.3198704e-09)
+bones/6/enabled = true
+bones/6/position = Vector3(1.7437439e-09, 0.6701902, -1.3198704e-09)
+bones/6/rotation = Quaternion(-0.6048695, -9.4929426e-08, 2.1631837e-07, 0.7963246)
+bones/6/scale = Vector3(1, 0.99999994, 0.9999998)
+
+[node name="Hip_001" type="MeshInstance3D" parent="Bipede/Pibede/Skeleton3D" unique_id=256897]
+mesh = SubResource("ArrayMesh_kc5tp")
+skin = SubResource("Skin_pbqae")
+skeleton = NodePath("..")
+
+[node name="LeftCalf_001" type="MeshInstance3D" parent="Bipede/Pibede/Skeleton3D" unique_id=767368]
+mesh = SubResource("ArrayMesh_8bl4u")
+skin = SubResource("Skin_pbqae")
+skeleton = NodePath("..")
+
+[node name="LeftFoot_001" type="MeshInstance3D" parent="Bipede/Pibede/Skeleton3D" unique_id=403565131]
+mesh = SubResource("ArrayMesh_g760h")
+skin = SubResource("Skin_pbqae")
+skeleton = NodePath("..")
+
+[node name="LeftTigh_001" type="MeshInstance3D" parent="Bipede/Pibede/Skeleton3D" unique_id=1740935178]
+mesh = SubResource("ArrayMesh_5524q")
+skin = SubResource("Skin_pbqae")
+skeleton = NodePath("..")
+
+[node name="RightCalf_001" type="MeshInstance3D" parent="Bipede/Pibede/Skeleton3D" unique_id=1250417474]
+mesh = SubResource("ArrayMesh_06ova")
+skin = SubResource("Skin_pbqae")
+skeleton = NodePath("..")
+
+[node name="RightFoot_001" type="MeshInstance3D" parent="Bipede/Pibede/Skeleton3D" unique_id=814404264]
+mesh = SubResource("ArrayMesh_nljfd")
+skin = SubResource("Skin_pbqae")
+skeleton = NodePath("..")
+
+[node name="RightTigh_001" type="MeshInstance3D" parent="Bipede/Pibede/Skeleton3D" unique_id=1276364618]
+mesh = SubResource("ArrayMesh_da7el")
+skin = SubResource("Skin_pbqae")
+skeleton = NodePath("..")
+
+[node name="PhysicalBoneSimulator3D" type="PhysicalBoneSimulator3D" parent="Bipede/Pibede/Skeleton3D" unique_id=273577979]
+
+[node name="Physical Bone Hips" type="PhysicalBone3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1371300067]
+transform = Transform3D(0.052979477, -0.2511162, -0.96650606, -0.11518286, 0.9598686, -0.25570548, 0.99193054, 0.12487206, 0.021929055, 0.082241505, 1.3370869, 0.0018690932)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.212853e-06, -2.5097655e-05, 0.08509842)
+body_offset = Transform3D(0.052979246, -0.25111622, -0.96650606, 1.8104911e-06, 0.9678656, -0.25146934, 0.99859595, 0.0133209005, 0.051277243, 0.082241505, 0.021423936, -0.0043694824)
+bone_name = "Hips"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Hips" unique_id=1878792777]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_8b1hv")
+
+[node name="Physical Bone Tigh_L" type="PhysicalBone3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D" unique_id=396672682]
+transform = Transform3D(1, -1.0670061e-08, -2.733508e-08, 2.6561612e-08, -0.066772126, 0.9977683, -1.247147e-08, -0.9977682, -0.066772126, 0.16448303, 1.0795426, 0.01869607)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.454783e-09, 2.9471578e-06, 0.27995425)
+body_offset = Transform3D(1, -2.4513724e-13, -3.7314592e-08, -3.731458e-08, 1.7136335e-07, -1.0000002, 1.7408297e-13, 1.0000006, 1.7136335e-07, 1.4901161e-08, 0.2799543, -2.9951334e-06)
+bone_name = "Tigh.L"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 180.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Tigh_L" unique_id=800613907]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_riobe")
+
+[node name="Physical Bone Calf_L" type="PhysicalBone3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1779413004]
+transform = Transform3D(1, 2.3841231e-07, 2.601331e-09, -1.5895674e-08, 0.055778965, 0.9984431, 2.3789605e-07, -0.9984431, 0.055778965, 0.16448303, 0.4657237, 0.018693559)
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.716197e-10, 6.3347306e-07, 0.33506536)
+body_offset = Transform3D(1, -6.338041e-12, 2.6013423e-09, 2.6013147e-09, 3.7252903e-09, -1.0000002, 5.954348e-12, 1.0000007, -1.0058284e-07, 0, 0.33506545, -5.9977174e-07)
+bone_name = "Calf.L"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Calf_L" unique_id=537014770]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_bpaw8")
+
+[node name="Physical Bone Foot_L" type="PhysicalBone3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1533552364]
+transform = Transform3D(1, 4.9738013e-13, 4.7683784e-07, 4.51509e-07, -0.32158282, -0.94688153, 1.5334237e-07, 0.9468815, -0.32158285, 0.16448303, 0.1311208, 8.940697e-08)
+joint_type = 5
+body_offset = Transform3D(1, 2.2737368e-13, 1.2434498e-13, -1.4210855e-14, 1.0000007, -5.364418e-07, -4.0145665e-13, 1.4901161e-07, 1.0000005, 0, 0, 0)
+bone_name = "Foot.L"
+joint_constraints/x/linear_limit_enabled = true
+joint_constraints/x/linear_limit_upper = 0.0
+joint_constraints/x/linear_limit_lower = 0.0
+joint_constraints/x/linear_limit_softness = 0.7
+joint_constraints/x/linear_spring_enabled = false
+joint_constraints/x/linear_spring_stiffness = 0.0
+joint_constraints/x/linear_spring_damping = 0.0
+joint_constraints/x/linear_equilibrium_point = 0.0
+joint_constraints/x/linear_restitution = 0.5
+joint_constraints/x/linear_damping = 1.0
+joint_constraints/x/angular_limit_enabled = true
+joint_constraints/x/angular_limit_upper = 0.0
+joint_constraints/x/angular_limit_lower = 0.0
+joint_constraints/x/angular_limit_softness = 0.5
+joint_constraints/x/angular_restitution = 0.0
+joint_constraints/x/angular_damping = 1.0
+joint_constraints/x/erp = 0.5
+joint_constraints/x/angular_spring_enabled = false
+joint_constraints/x/angular_spring_stiffness = 0.0
+joint_constraints/x/angular_spring_damping = 0.0
+joint_constraints/x/angular_equilibrium_point = 0.0
+joint_constraints/y/linear_limit_enabled = true
+joint_constraints/y/linear_limit_upper = 0.0
+joint_constraints/y/linear_limit_lower = 0.0
+joint_constraints/y/linear_limit_softness = 0.7
+joint_constraints/y/linear_spring_enabled = false
+joint_constraints/y/linear_spring_stiffness = 0.0
+joint_constraints/y/linear_spring_damping = 0.0
+joint_constraints/y/linear_equilibrium_point = 0.0
+joint_constraints/y/linear_restitution = 0.5
+joint_constraints/y/linear_damping = 1.0
+joint_constraints/y/angular_limit_enabled = true
+joint_constraints/y/angular_limit_upper = 0.0
+joint_constraints/y/angular_limit_lower = 0.0
+joint_constraints/y/angular_limit_softness = 0.5
+joint_constraints/y/angular_restitution = 0.0
+joint_constraints/y/angular_damping = 1.0
+joint_constraints/y/erp = 0.5
+joint_constraints/y/angular_spring_enabled = false
+joint_constraints/y/angular_spring_stiffness = 0.0
+joint_constraints/y/angular_spring_damping = 0.0
+joint_constraints/y/angular_equilibrium_point = 0.0
+joint_constraints/z/linear_limit_enabled = true
+joint_constraints/z/linear_limit_upper = 0.0
+joint_constraints/z/linear_limit_lower = 0.0
+joint_constraints/z/linear_limit_softness = 0.7
+joint_constraints/z/linear_spring_enabled = false
+joint_constraints/z/linear_spring_stiffness = 0.0
+joint_constraints/z/linear_spring_damping = 0.0
+joint_constraints/z/linear_equilibrium_point = 0.0
+joint_constraints/z/linear_restitution = 0.5
+joint_constraints/z/linear_damping = 1.0
+joint_constraints/z/angular_limit_enabled = true
+joint_constraints/z/angular_limit_upper = 0.0
+joint_constraints/z/angular_limit_lower = 0.0
+joint_constraints/z/angular_limit_softness = 0.5
+joint_constraints/z/angular_restitution = 0.0
+joint_constraints/z/angular_damping = 1.0
+joint_constraints/z/erp = 0.5
+joint_constraints/z/angular_spring_enabled = false
+joint_constraints/z/angular_spring_stiffness = 0.0
+joint_constraints/z/angular_spring_damping = 0.0
+joint_constraints/z/angular_equilibrium_point = 0.0
+
+[node name="Physical Bone Tigh_R" type="PhysicalBone3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1420246566]
+transform = Transform3D(1, 1.0669385e-08, -4.1772243e-09, 4.8803193e-09, -0.066772126, 0.9977683, 1.0366652e-08, -0.9977682, -0.066772126, -0.16448298, 1.0795697, 0.018691247)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9628527e-09, -5.6311677e-08, 0.27992696)
+body_offset = Transform3D(1, -8.348877e-14, -1.4156739e-08, -1.4156726e-08, 2.0116568e-07, -1.0000002, 1.7763568e-15, 1.0000004, 2.0116568e-07, 0, 0.27992702, 0)
+bone_name = "Tigh.R"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 180.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Tigh_R" unique_id=1736191270]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_mjnpv")
+
+[node name="Physical Bone Calf_R" type="PhysicalBone3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D" unique_id=646837717]
+transform = Transform3D(1, -2.384189e-07, -2.6021356e-09, 1.5896799e-08, 0.055778783, 0.9984432, -2.3790254e-07, -0.9984432, 0.055778783, -0.16448298, 0.46576193, 0.018695656)
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7177693e-10, 5.523447e-07, 0.33502707)
+body_offset = Transform3D(1, 9.947598e-14, -2.6021088e-09, -2.6021008e-09, 1.8253922e-07, -1.0000002, 0, 1.0000005, 1.4156103e-07, 0, 0.33502716, -5.9977174e-07)
+bone_name = "Calf.R"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Calf_R" unique_id=956612288]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_rlxs1")
+
+[node name="Physical Bone Foot_R" type="PhysicalBone3D" parent="Bipede/Pibede/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1634881879]
+transform = Transform3D(1, 1.5631946e-13, -4.768376e-07, -4.5150864e-07, -0.32158265, -0.9468816, -1.5334282e-07, 0.9468816, -0.32158265, -0.16448298, 0.1311208, 2.9802322e-08)
+joint_type = 5
+body_offset = Transform3D(1, 4.2632564e-14, 1.8829382e-13, 0, 1.0000006, -2.3841858e-07, -3.5527137e-15, 5.9604645e-08, 1.0000005, 0, 0, 0)
+bone_name = "Foot.R"
+joint_constraints/x/linear_limit_enabled = true
+joint_constraints/x/linear_limit_upper = 0.0
+joint_constraints/x/linear_limit_lower = 0.0
+joint_constraints/x/linear_limit_softness = 0.7
+joint_constraints/x/linear_spring_enabled = false
+joint_constraints/x/linear_spring_stiffness = 0.0
+joint_constraints/x/linear_spring_damping = 0.0
+joint_constraints/x/linear_equilibrium_point = 0.0
+joint_constraints/x/linear_restitution = 0.5
+joint_constraints/x/linear_damping = 1.0
+joint_constraints/x/angular_limit_enabled = true
+joint_constraints/x/angular_limit_upper = 0.0
+joint_constraints/x/angular_limit_lower = 0.0
+joint_constraints/x/angular_limit_softness = 0.5
+joint_constraints/x/angular_restitution = 0.0
+joint_constraints/x/angular_damping = 1.0
+joint_constraints/x/erp = 0.5
+joint_constraints/x/angular_spring_enabled = false
+joint_constraints/x/angular_spring_stiffness = 0.0
+joint_constraints/x/angular_spring_damping = 0.0
+joint_constraints/x/angular_equilibrium_point = 0.0
+joint_constraints/y/linear_limit_enabled = true
+joint_constraints/y/linear_limit_upper = 0.0
+joint_constraints/y/linear_limit_lower = 0.0
+joint_constraints/y/linear_limit_softness = 0.7
+joint_constraints/y/linear_spring_enabled = false
+joint_constraints/y/linear_spring_stiffness = 0.0
+joint_constraints/y/linear_spring_damping = 0.0
+joint_constraints/y/linear_equilibrium_point = 0.0
+joint_constraints/y/linear_restitution = 0.5
+joint_constraints/y/linear_damping = 1.0
+joint_constraints/y/angular_limit_enabled = true
+joint_constraints/y/angular_limit_upper = 0.0
+joint_constraints/y/angular_limit_lower = 0.0
+joint_constraints/y/angular_limit_softness = 0.5
+joint_constraints/y/angular_restitution = 0.0
+joint_constraints/y/angular_damping = 1.0
+joint_constraints/y/erp = 0.5
+joint_constraints/y/angular_spring_enabled = false
+joint_constraints/y/angular_spring_stiffness = 0.0
+joint_constraints/y/angular_spring_damping = 0.0
+joint_constraints/y/angular_equilibrium_point = 0.0
+joint_constraints/z/linear_limit_enabled = true
+joint_constraints/z/linear_limit_upper = 0.0
+joint_constraints/z/linear_limit_lower = 0.0
+joint_constraints/z/linear_limit_softness = 0.7
+joint_constraints/z/linear_spring_enabled = false
+joint_constraints/z/linear_spring_stiffness = 0.0
+joint_constraints/z/linear_spring_damping = 0.0
+joint_constraints/z/linear_equilibrium_point = 0.0
+joint_constraints/z/linear_restitution = 0.5
+joint_constraints/z/linear_damping = 1.0
+joint_constraints/z/angular_limit_enabled = true
+joint_constraints/z/angular_limit_upper = 0.0
+joint_constraints/z/angular_limit_lower = 0.0
+joint_constraints/z/angular_limit_softness = 0.5
+joint_constraints/z/angular_restitution = 0.0
+joint_constraints/z/angular_damping = 1.0
+joint_constraints/z/erp = 0.5
+joint_constraints/z/angular_spring_enabled = false
+joint_constraints/z/angular_spring_stiffness = 0.0
+joint_constraints/z/angular_spring_damping = 0.0
+joint_constraints/z/angular_equilibrium_point = 0.0
